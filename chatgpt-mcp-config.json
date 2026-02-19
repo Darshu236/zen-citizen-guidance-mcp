@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "zen-citizen-guidance": {
+      "command": "node",
+      "args": [
+        "c:\\Users\\darsh\\Downloads\\mcp\\src\\server.mjs"
+      ],
+      "cwd": "c:\\Users\\darsh\\Downloads\\mcp"
+    }
+  }
+}
